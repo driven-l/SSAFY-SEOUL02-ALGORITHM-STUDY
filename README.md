@@ -40,13 +40,13 @@
  <tr>
     <td align="center"><a href="https://github.com/gyeongpunch"><img src="https://avatars.githubusercontent.com/gyeongpunch" width="130px;" alt=""></a></td>
     <td align="center"><a href="https://github.com/EUNJAE1012"><img src="https://avatars.githubusercontent.com/EUNJAE1012" width="130px;" alt=""></a></td>
-    <td align="center"><a href="https://github.com/whitepodo"><img src="https://avatars.githubusercontent.com/whitepodo" width="130px;" alt=""></a></td>
+    <td align="center"><a href="https://github.com/driven-l"><img src="https://avatars.githubusercontent.com/driven-l" width="130px;" alt=""></a></td>
     <td align="center"><a href="https://github.com/yellowjang"><img src="https://avatars.githubusercontent.com/yellowjang" width="130px;" alt=""></a></td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/gyeongpunch"><b>gyeongpunch</b></a></td>
     <td align="center"><a href="https://github.com/EUNJAE1012"><b>EUNJAE1012</b></a></td>
-    <td align="center"><a href="https://github.com/whitepodo"><b>whitepodo</b></a></td>
+    <td align="center"><a href="https://github.com/driven-l"><b>driven-l</b></a></td>
     <td align="center"><a href="https://github.com/yellowjang"><b>yellowjang</b></a></td>
   </tr>
   <tr> 
